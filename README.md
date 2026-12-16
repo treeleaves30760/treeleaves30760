@@ -7,7 +7,18 @@
 Hello everyone, I am a student from NTHU EE. <br>
 Currently working on LLM, VLM, and my special project [PyMD](https://github.com/treeleaves30760/PyMD), a Python-powered markdown renderer.<br>
 I’m currently learning VLM with Memory and Agent<br>
-You can reach me with email: [treeleaves30760](treeleaves30760@gmail.com)<br>
+You can reach me by email: [treeleaves30760](mailto:treeleaves30760@gmail.com)<br>
+
+## Try a project
+
+| What would you like to do? | Start here |
+| --- | --- |
+| Turn a Markdown outline into editable PowerPoint slides | [Open the converter](https://markdown-ppt-converter.vercel.app/) · [English example](https://github.com/treeleaves30760/Markdown_PPT_Converter/blob/master/example/example.md) · [繁體中文範例](https://github.com/treeleaves30760/Markdown_PPT_Converter/blob/master/example/example-zh.md) |
+| Build a neural network visually | [CodefyUI](https://github.com/CodefyUI/CodefyUI) · [Example workflows](https://docs.codefyui.com/usage/examples-gallery) |
+| Keep a terminal running across coding-agent sessions | [pairmux](https://github.com/treeleaves30760/pairmux) · [First session](https://pairmux-docs.treeleaves30760.com/) |
+| Configure model providers for multiple coding tools | [all-code](https://github.com/treeleaves30760/all-code) · [Getting started](https://treeleaves30760.github.io/all-code/getting-started) |
+| Recolor a single stroke without redrawing the picture | [pixelcanvas](https://github.com/treeleaves30760/pixelcanvas) · [Try the mug example](https://github.com/treeleaves30760/pixelcanvas/tree/main/examples/stroke-flow) |
+| Run a team of coding agents locally | [pondlet](https://github.com/treeleaves30760/pondlet) · [Build from source](https://github.com/treeleaves30760/pondlet/blob/main/docs/getting-started.md) |
 
 ---
 
